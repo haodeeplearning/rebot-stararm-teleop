@@ -1,0 +1,11 @@
+[Unit]
+Description=Bring up can0 at 1 Mbps for reBot arm
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c '/sbin/ip link set can0 down 2>/dev/null; /sbin/ip link set can0 up type can bitrate 1000000 restart-ms 100'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

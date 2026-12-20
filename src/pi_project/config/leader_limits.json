@@ -1,0 +1,69 @@
+{
+  "comment": "Star Arm 102-FL 实测量程；由 tmp/make_limits.py 生成，别手改",
+  "source": {
+    "measured_at": "2026-12-08T15:22:12",
+    "port": "/dev/ttyUSB0",
+    "secs_per_axis": 25.0,
+    "method": "tmp/leader_travel.py：手掰到两端硬限位，100Hz 采样，连续角 min/max",
+    "margin_deg": 2.0,
+    "generated_at": "2026-12-08T15:24:08"
+  },
+  "joints": {
+    "joint1": {
+      "min_deg": -108.2,
+      "max_deg": 109.8,
+      "raw_min_deg": -106.2,
+      "raw_max_deg": 107.8,
+      "raw_span_deg": 214.0,
+      "samples": 1923
+    },
+    "joint2": {
+      "min_deg": -2.3,
+      "max_deg": 197.4,
+      "raw_min_deg": -0.3,
+      "raw_max_deg": 195.4,
+      "raw_span_deg": 195.7,
+      "samples": 1676
+    },
+    "joint3": {
+      "min_deg": -269.8,
+      "max_deg": 0.6,
+      "raw_min_deg": -267.8,
+      "raw_max_deg": -1.4,
+      "raw_span_deg": 266.4,
+      "samples": 1992
+    },
+    "joint4": {
+      "min_deg": -106.2,
+      "max_deg": 96.2,
+      "raw_min_deg": -104.2,
+      "raw_max_deg": 94.2,
+      "raw_span_deg": 198.4,
+      "samples": 1387
+    },
+    "joint5": {
+      "min_deg": -69.9,
+      "max_deg": 67.4,
+      "raw_min_deg": -67.9,
+      "raw_max_deg": 65.4,
+      "raw_span_deg": 133.3,
+      "samples": 883
+    },
+    "joint6": {
+      "min_deg": -169.3,
+      "max_deg": 141.0,
+      "raw_min_deg": -167.3,
+      "raw_max_deg": 139.0,
+      "raw_span_deg": 306.3,
+      "samples": 1993
+    },
+    "joint7_left": {
+      "min_deg": -2.3,
+      "max_deg": 114.5,
+      "raw_min_deg": -0.3,
+      "raw_max_deg": 112.5,
+      "raw_span_deg": 112.8,
+      "samples": 1136
+    }
+  }
+}

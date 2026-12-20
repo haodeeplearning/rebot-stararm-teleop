@@ -1,0 +1,207 @@
+/* reBot B601-RS 控制台 —— 浅色主题 */
+
+QMainWindow,
+QWidget {
+    background: #f4f6f9;
+    color: #1f2329;
+    font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    font-size: 10pt;
+}
+
+QLabel#label_title {
+    font-size: 16pt;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+/* 状态小胶囊：off / ready / on 三种状态由代码设置 property */
+QLabel#label_status {
+    border-radius: 15px;
+    padding: 4px 10px;
+    font-size: 9.5pt;
+    font-weight: 600;
+    background: #e8ebef;
+    color: #5b6472;
+}
+QLabel#label_status[state="ready"] {
+    background: #e0edff;
+    color: #1d4ed8;
+}
+QLabel#label_status[state="on"] {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* 使能按钮 */
+QPushButton#btn_enable {
+    border: none;
+    border-radius: 10px;
+    font-size: 12pt;
+    font-weight: 600;
+    color: white;
+    background: #16a34a;
+}
+QPushButton#btn_enable:hover {
+    background: #15803d;
+}
+QPushButton#btn_enable:pressed {
+    background: #166534;
+}
+QPushButton#btn_enable[state="on"] {
+    background: #dc2626;
+}
+QPushButton#btn_enable[state="on"]:hover {
+    background: #b91c1c;
+}
+QPushButton#btn_enable:disabled {
+    background: #d7dbe1;
+    color: #8a93a0;
+}
+
+/* 分组框 */
+QGroupBox {
+    background: #ffffff;
+    border: 1px solid #e3e7ee;
+    border-radius: 12px;
+    margin-top: 16px;
+    padding: 14px 12px 12px 12px;
+    font-weight: 600;
+    color: #374151;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 14px;
+    padding: 0 6px;
+    color: #64748b;
+    font-size: 9.5pt;
+}
+
+/* 数值框 */
+QDoubleSpinBox {
+    background: #f8fafc;
+    border: 1px solid #d9dee7;
+    border-radius: 7px;
+    padding: 3px 6px;
+    selection-background-color: #bfdbfe;
+    selection-color: #1e3a8a;
+}
+QDoubleSpinBox:hover {
+    border-color: #b8c0cc;
+}
+QDoubleSpinBox:focus {
+    border: 1px solid #2563eb;
+    background: #ffffff;
+}
+QDoubleSpinBox:disabled {
+    background: #f1f3f6;
+    color: #9aa3b0;
+    border-color: #e5e8ee;
+}
+QDoubleSpinBox::up-button,
+QDoubleSpinBox::down-button {
+    width: 0;
+    border: none;
+    background: transparent;
+}
+
+/* 滑块 */
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #e6e9ef;
+    border-radius: 3px;
+}
+QSlider::sub-page:horizontal {
+    background: #3b82f6;
+    border-radius: 3px;
+}
+QSlider::add-page:horizontal {
+    background: #e6e9ef;
+    border-radius: 3px;
+}
+QSlider::handle:horizontal {
+    width: 16px;
+    height: 16px;
+    margin: -6px 0;
+    border-radius: 9px;
+    background: #ffffff;
+    border: 2px solid #3b82f6;
+}
+QSlider::handle:horizontal:hover {
+    background: #eff6ff;
+    border-color: #1d4ed8;
+}
+QSlider::sub-page:horizontal:disabled {
+    background: #c9d6f5;
+}
+QSlider::add-page:horizontal:disabled {
+    background: #eef0f4;
+}
+QSlider::handle:horizontal:disabled {
+    background: #f6f7f9;
+    border-color: #ccd2da;
+}
+
+/* 接口列表 */
+QListWidget {
+    background: #f8fafc;
+    border: 1px solid #dfe4ec;
+    border-radius: 9px;
+    padding: 4px;
+    outline: none;
+}
+QListWidget::item {
+    padding: 7px 8px;
+    border-radius: 7px;
+    color: #334155;
+}
+QListWidget::item:hover {
+    background: #eef2f7;
+}
+QListWidget::item:selected {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+QListWidget:disabled {
+    background: #f4f5f7;
+    color: #9aa3b0;
+}
+
+/* 普通按钮 */
+QPushButton {
+    background: #ffffff;
+    border: 1px solid #d9dee7;
+    border-radius: 8px;
+    padding: 7px 14px;
+    color: #374151;
+}
+QPushButton:hover {
+    background: #f5f7fa;
+    border-color: #c3cad6;
+}
+QPushButton:pressed {
+    background: #eceff4;
+}
+QPushButton:disabled {
+    background: #f3f4f7;
+    color: #a3aab5;
+    border-color: #e9ecf1;
+}
+
+QCheckBox {
+    color: #4b5563;
+    spacing: 8px;
+}
+QCheckBox:disabled {
+    color: #a3aab5;
+}
+
+QStatusBar {
+    background: #ffffff;
+    border-top: 1px solid #e6e9ef;
+    color: #556070;
+    font-size: 9.5pt;
+}
+QStatusBar::item {
+    border: none;
+}

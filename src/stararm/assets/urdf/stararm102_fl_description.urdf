@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com)
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="stararm102_fl_description">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00667834253031468 -0.00417660563990577 0.0111466998783985"
+        rpy="0 0 0" />
+      <mass
+        value="0.200538" />
+      <inertia
+        ixx="0.000323048"
+        ixy="-1.66183e-08"
+        ixz="-2.0185e-06"
+        iyy="0.000147818"
+        iyz="4.49768e-08"
+        izz="0.00044507" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="-0.000852691744796436 3.44764229769992E-05 0.0377475507078772"
+        rpy="0 0 0" />
+      <mass
+        value="0.123846" />
+      <inertia
+        ixx="3.58777e-05"
+        ixy="5.08684e-13"
+        ixz="1.28153e-06"
+        iyy="2.31591e-05"
+        iyz="-1.13013e-08"
+        izz="4.06115e-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="0 -0.004138 0.02785"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-2.27"
+      upper="2.27"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="0.0657767013029727 4.83058442201506E-05 1.86969634896764E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.128154" />
+      <inertia
+        ixx="4.69385e-05"
+        ixy="-2.70502e-06"
+        ixz="-5.49347e-09"
+        iyy="0.000135398"
+        iyz="9.52794e-11"
+        izz="0.000101996" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2"
+    type="revolute">
+    <origin
+      xyz="0.0001 0 0.061025"
+      rpy="-1.5708 0 3.1416" />
+    <parent
+      link="link1" />
+    <child
+      link="link2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="0.0219670047638833 -0.0558862979532862 -2.32297530552865E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.110923" />
+      <inertia
+        ixx="0.000107912"
+        ixy="1.07838e-05"
+        ixz="3.05769e-10"
+        iyy="4.28184e-05"
+        iyz="-1.88045e-08"
+        izz="8.51071e-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3"
+    type="revolute">
+    <origin
+      xyz="0.12162 -0.0021 0"
+      rpy="0 0 -1.5708" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="0.0229484355874225 -0.000688761609614966 -5.46336290551225E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.104462" />
+      <inertia
+        ixx="4.16251e-05"
+        ixy="3.84673e-08"
+        ixz="1.63728e-08"
+        iyy="5.17569e-05"
+        iyz="6.55747e-09"
+        izz="2.40844e-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint4"
+    type="revolute">
+    <origin
+      xyz="0.024219 -0.10865 0"
+      rpy="0 0 -1.5708" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="0.0239721333681058 1.60405714180919E-06 0.00974398571821249"
+        rpy="0 0 0" />
+      <mass
+        value="0.078615" />
+      <inertia
+        ixx="1.56394e-05"
+        ixy="1.10332e-09"
+        ixz="3.79942e-07"
+        iyy="2.44795e-05"
+        iyz="2.00007e-10"
+        izz="2.20325e-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="0.035 0.00122 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.0471975511965976"
+      upper="1.0471975511965976"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="0.00427291306576536 0.00025827659516546 -0.0775271903843125"
+        rpy="0 0 0" />
+      <mass
+        value="0.082923" />
+      <inertia
+        ixx="1.79543e-05"
+        ixy="3.74999e-07"
+        ixz="-2.9641e-06"
+        iyy="1.88088e-05"
+        iyz="1.34326e-07"
+        izz="2.35772e-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint6"
+    type="revolute">
+    <origin
+      xyz="0.15168 0 0.002625"
+      rpy="-1.5708 0 -1.5708" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-2.27"
+      upper="2.27"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link7_left">
+    <inertial>
+      <origin
+        xyz="0.0281158042585856 0.000121846123429721 0.000126777556244531"
+        rpy="0 0 0" />
+      <mass
+        value="0.017769" />
+      <inertia
+        ixx="5.40195e-06"
+        ixy="-2.46972e-07"
+        ixz="5.37629e-08"
+        iyy="1.21501e-05"
+        iyz="1.38703e-10"
+        izz="7.70934e-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link7_left.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link7_left.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint7_left"
+    type="revolute">
+    <origin
+      xyz="0.012325 0.0004 -0.07313"
+      rpy="1.5708 -1.5708 0" />
+    <parent
+      link="link6" />
+    <child
+      link="link7_left" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.27"
+      upper="2.27"
+      effort="100"
+      velocity="1" />
+  </joint>
+  <link
+    name="link7_right">
+    <inertial>
+      <origin
+        xyz="0.0296744564241079 -9.10791758051248E-05 0.000248475512152638"
+        rpy="0 0 0" />
+      <mass
+        value="0.017769" />
+      <inertia
+        ixx="4.80185e-06"
+        ixy="2.74882e-07"
+        ixz="6.85252e-08"
+        iyy="1.11171e-05"
+        iyz="-4.57296e-10"
+        izz="7.30621e-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link7_right.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://stararm102_fl_description/meshes/link7_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint7_right"
+    type="revolute">
+    <origin
+      xyz="-0.009675 0.0004 -0.07313"
+      rpy="1.5708 -1.5708 0" />
+    <parent
+      link="link6" />
+    <child
+      link="link7_right" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.27"
+      upper="2.27"
+      effort="100"
+      velocity="1" />
+      <mimic joint="joint7_left" multiplier="-1" />
+  </joint>
+</robot>

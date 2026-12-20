@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "model": "rs-00",
+  "sign": 1.0,
+  "deg_at_zero": 127.1,
+  "deg_per_mm": 4.79,
+  "min_deg": 125.0,
+  "max_deg": 480.0,
+  "kp": 15.0,
+  "kd": 2.0,
+  "open_mm": 71.5,
+  "torque_limit": 1.5,
+  "torque_hold_s": 0.4
+}

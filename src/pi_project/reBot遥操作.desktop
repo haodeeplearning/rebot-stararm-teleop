@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=reBot 遥操作
+Comment=Star Arm 主臂 → reBot 从臂 3D 同步
+Exec=/home/nvidia/Desktop/reBot_Project/启动reBot.sh
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;
+StartupNotify=true

@@ -1,0 +1,19 @@
+# Local Python environments, backups & scratch
+env/
+back/
+tmp/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime logs & local captures
+*.log
+src/pi_project/data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
